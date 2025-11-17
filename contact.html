@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - Skyline Apparel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <img src="weblogo.png" alt="Skyline Apparel Logo">
+    <div id="cart">
+      <a href="cart.html" class="cartt">🛒 Cart</a>
+    </div>
+  </header>
+
+ 
+  <nav>
+    <a href="home.html">Home |</a>
+    <a href="shop.html">Shop |</a>
+    <a href="contact.html" class="active">Contact |</a>
+    <a href="about.html">About Us</a>
+  </nav>
+
+  
+  <main>
+    <div class="contact-container">
+      <h1>Contact Us</h1>
+      <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+       
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+       
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+
+        
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        
+        <p>Preferred Contact Method:</p>
+        <input type="radio" id="contactEmail" name="contactMethod" value="Email" required>
+        <label for="contactEmail">Email</label>
+        <input type="radio" id="contactPhone" name="contactMethod" value="Phone">
+        <label for="contactPhone">Phone</label>
+
+       
+        <p>Subscribe to newsletter:</p>
+        <input type="checkbox" id="subscribe" name="subscribe">
+        <label for="subscribe">Yes, sign me up!</label>
+
+       
+        <input type="submit" value="Send Message">
+      </form>
+    </div>
+  </main>
+
+ 
+  <footer>
+    <p>&copy; 2025 Skyline Apparel. All rights reserved.</p>
+  </footer>
+</body>
+</html>
